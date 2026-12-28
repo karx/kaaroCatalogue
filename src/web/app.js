@@ -112,6 +112,39 @@ function getRoute() {
   return hash;
 }
 
+// ============================================
+// Per-catalog theme
+// ============================================
+const THEME_LABELS = {
+  overview: 'Archive',
+  poetry: 'Poetry',
+  comedy: 'Comedy',
+  postcards: 'Postcards',
+  shabdkosh: 'शब्दकोष',
+};
+
+function themeForRoute(route) {
+  if (route.startsWith('/explore/poets') || route.startsWith('/work/')) return 'poetry';
+  if (route.startsWith('/explore/comedy') || route.startsWith('/video/')) return 'comedy';
+  if (route.startsWith('/explore/postcards') || route.startsWith('/postcard/')) return 'postcards';
+  if (route.startsWith('/explore/shabdkosh') || route.startsWith('/word/')) return 'shabdkosh';
+  if (route.startsWith('/poet/')) {
+    // /poet/:id renders both poets and comedians
+    const id = route.split('/')[2] || '';
+    return id.startsWith('comedian') ? 'comedy' : 'poetry';
+  }
+  return 'overview';
+}
+
+function applyTheme(route) {
+  const theme = themeForRoute(route);
+  document.documentElement.dataset.catalog = theme;
+  const app = document.getElementById('app');
+  if (app) app.dataset.catalog = theme;
+  const indicator = document.getElementById('nav-catalog-indicator');
+  if (indicator) indicator.textContent = THEME_LABELS[theme];
+}
+
 function updateActiveNav(route) {
   document.querySelectorAll('.nav-link').forEach(link => {
     link.classList.remove('active');
@@ -128,6 +161,7 @@ function updateActiveNav(route) {
 
 async function router() {
   const route = getRoute();
+  applyTheme(route);
   updateActiveNav(route);
 
   let handler = routes[route];
@@ -323,22 +357,22 @@ async function renderExplorePage(catalogType = null) {
       <div class="animate-fade-in">
         <h1 style="margin-bottom: var(--space-xl);">Choose a Catalog</h1>
         <div class="catalog-grid">
-          <div class="catalog-card" onclick="window.location.hash = '/explore/comedy'">
+          <div class="catalog-card" data-catalog="comedy" onclick="window.location.hash = '/explore/comedy'">
             <div class="catalog-icon">🎤</div>
             <h2 class="catalog-title">Comedy Index</h2>
             <p class="catalog-description">Stand-up comedians worldwide</p>
           </div>
-          <div class="catalog-card" onclick="window.location.hash = '/explore/poets'">
+          <div class="catalog-card" data-catalog="poets" onclick="window.location.hash = '/explore/poets'">
             <div class="catalog-icon">📜</div>
             <h2 class="catalog-title">Indian Poets</h2>
             <p class="catalog-description">Kavis across the ages</p>
           </div>
-          <div class="catalog-card" onclick="window.location.hash = '/explore/postcards'">
+          <div class="catalog-card" data-catalog="postcards" onclick="window.location.hash = '/explore/postcards'">
             <div class="catalog-icon">📮</div>
             <h2 class="catalog-title">Postcards</h2>
             <p class="catalog-description">Front scenes, postmarks, and notes from across India</p>
           </div>
-          <div class="catalog-card" onclick="window.location.hash = '/explore/shabdkosh'">
+          <div class="catalog-card" data-catalog="shabdkosh" onclick="window.location.hash = '/explore/shabdkosh'">
             <div class="catalog-icon shabdkosh-glyph-icon">अ</div>
             <h2 class="catalog-title">शब्दकोष</h2>
             <p class="catalog-description">Evocative Hindi, Urdu &amp; Sanskrit words with roots</p>

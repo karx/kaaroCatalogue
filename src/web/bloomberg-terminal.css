@@ -5,19 +5,19 @@
 
 /* Terminal Color Palette */
 :root {
-    --terminal-bg: #000000;
-    --terminal-bg-alt: #0a0a0a;
-    --terminal-border: #1a1a1a;
-    --terminal-border-bright: #333333;
+    --terminal-bg: #11100e;
+    --terminal-bg-alt: #191714;
+    --terminal-border: #2a2723;
+    --terminal-border-bright: #45403a;
 
-    --terminal-text: #d4d4d4;
-    --terminal-text-bright: #ffffff;
-    --terminal-text-dim: #808080;
+    --terminal-text: #f2ede4;
+    --terminal-text-bright: #f2ede4;
+    --terminal-text-dim: #a39b8f;
 
-    --terminal-orange: #ff6b35;
-    --terminal-blue: #00a8cc;
-    --terminal-green: #00ff85;
-    --terminal-yellow: #f9ca24;
+    --terminal-orange: #c89b3c;
+    --terminal-blue: #d8b46a;
+    --terminal-green: #c89b3c;
+    --terminal-yellow: #d8b46a;
 
     --terminal-font-mono: 'Courier New', 'Courier', monospace;
     --terminal-font-sans: 'Arial', 'Helvetica', sans-serif;
@@ -375,7 +375,7 @@
     width: 100%;
     padding-bottom: 56.25%;
     /* 16:9 aspect ratio */
-    background: #000;
+    background: var(--bg);
 }
 
 .video-iframe {
@@ -633,8 +633,8 @@
     flex-wrap: wrap;
     gap: 0.5rem;
     padding: 0.45rem 0.65rem;
-    background: rgba(255, 107, 53, 0.08);
-    border: 1px solid rgba(255, 107, 53, 0.25);
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
     border-radius: 4px;
 }
 
@@ -851,7 +851,7 @@
     top: 0.6rem;
     right: 0.6rem;
     padding: 0.2rem 0.5rem;
-    background: rgba(0, 0, 0, 0.78);
+    background: var(--bg-elevated);
     border: 1px solid var(--terminal-orange);
     color: var(--terminal-yellow);
     font-family: 'JetBrains Mono', var(--terminal-font-mono);
@@ -908,7 +908,7 @@
 
 .postcard-toggle-btn.active {
     background: var(--terminal-orange);
-    color: #000000;
+    color: var(--accent-ink);
     font-weight: 700;
 }
 
@@ -934,7 +934,7 @@
 
 .postcard-artwork-frame {
     padding: 1rem;
-    background: #050507;
+    background: var(--bg);
 }
 
 .postcard-front-caption {
@@ -967,7 +967,7 @@
     gap: 1.25rem;
     padding: 1.5rem;
     min-height: 320px;
-    background: linear-gradient(180deg, #0d0d11 0%, #09090c 100%);
+    background: var(--surface);
 }
 
 @media (max-width: 640px) {
@@ -1052,7 +1052,7 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: rgba(255, 107, 53, 0.08);
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
     font-family: 'JetBrains Mono', var(--terminal-font-mono);
     font-size: 0.66rem;
     color: var(--terminal-yellow);
@@ -1129,7 +1129,7 @@
 }
 
 .bloomberg-detail .btn-bookmark.active {
-    background: rgba(255, 107, 53, 0.15);
+    background: color-mix(in srgb, var(--accent) 15%, transparent);
     border-color: var(--terminal-orange);
     color: var(--terminal-orange);
     font-weight: 700;

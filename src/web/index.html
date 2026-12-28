@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-catalog="overview">
 
 <head>
   <meta charset="UTF-8">
@@ -20,21 +20,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap"
     rel="stylesheet">
 
   <title>KaaroCatalogue</title>
   <link rel="stylesheet" href="./index.css">
   <link rel="stylesheet" href="./bloomberg-terminal.css">
+  <link rel="stylesheet" href="./theme.css">
 </head>
 
 <body>
-  <div id="app">
+  <div id="app" data-catalog="overview">
     <!-- Navigation -->
     <nav class="nav-container" id="main-nav">
       <div class="nav-brand">
         <span class="brand-icon">📚</span>
         <span class="brand-text">Kaaro<span class="brand-highlight">Catalogue</span></span>
+        <span class="nav-catalog-indicator" id="nav-catalog-indicator">Archive</span>
       </div>
       <div class="nav-links">
         <a href="#/" class="nav-link active" data-route="insight">Insights</a>
