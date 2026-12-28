@@ -21,7 +21,8 @@ import {
   exportFilename,
   wrapText,
   templateStock,
-  contrastRatio
+  contrastRatio,
+  escapeXml
 } from '../../src/web/postcard-export.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -119,11 +120,33 @@ describe('front and back dimensions', () => {
 });
 
 describe('coloured empty template', () => {
-  it('blank front has no postmark or series text', () => {
+  const innerOf = svg => svg.slice(svg.indexOf('>') + 1, svg.lastIndexOf('</svg>'));
+  it('template front keeps the full coloured artwork, identical to the bespoke front', () => {
     for (const p of postcards) {
-      const f = renderFrontSvg(p, { mode: 'template' });
-      assert.equal(textOf(f).trim(), '', p.entityId);
-      assert.ok(!f.includes(p.location.postmark));
+      for (const size of ['6x4', 'a6']) {
+        const t = renderFrontSvg(p, { size, mode: 'template' });
+        const b = renderFrontSvg(p, { size, mode: 'bespoke' });
+        assert.equal(innerOf(t), innerOf(b), p.entityId + ' ' + size);
+        assert.ok(t.includes('<g transform="translate('), p.entityId + ' artwork placement');
+        const txt = textOf(t);
+        if (p.location.postmark) assert.ok(txt.includes(p.location.postmark), p.entityId + ' postmark');
+        assert.ok(txt.includes(escapeXml(String(p.series || 'POSTCARD').toUpperCase())), p.entityId + ' series');
+      }
+    }
+  });
+  it('template sheet and print document carry the full front artwork plus the writable back', () => {
+    for (const p of postcards) {
+      for (const size of ['6x4', 'a6']) {
+        const art = innerOf(renderFrontSvg(p, { size, mode: 'bespoke' }));
+        const sheet = renderSheetSvg(p, { size, mode: 'template', forExport: true });
+        assert.ok(sheet.includes(art.trim()), p.entityId + ' ' + size + ' sheet front artwork');
+        const back = innerOf(renderBackSvg(p, { size, mode: 'template' }));
+        assert.ok(sheet.includes(back.trim()), p.entityId + ' ' + size + ' sheet writable back');
+        const doc = renderPrintDocument(p, { size, mode: 'template' });
+        assert.ok(doc.includes(art.trim()), p.entityId + ' ' + size + ' print front artwork');
+        assert.ok(doc.includes(back.trim()), p.entityId + ' ' + size + ' print writable back');
+        if (p.back.inscription) assert.ok(!textOf(back).includes(p.back.inscription));
+      }
     }
   });
   it('writable back has no inscription, salutation, signoff or address text', () => {

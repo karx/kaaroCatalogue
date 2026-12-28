@@ -282,28 +282,6 @@ function placeArtwork(inner, size, bg) {
     + '<g transform="translate(0 ' + dy.toFixed(3) + ') scale(' + s.toFixed(5) + ')">' + inner + '</g>';
 }
 
-function templateFrontBody(postcard, size) {
-  const t = templateStock(postcard);
-  const { accent, gold, mid } = paletteOf(postcard);
-  const W = size.unitsW, H = size.unitsH;
-  let stripes = '';
-  for (let i = 0, x = 0; x < W; i++, x += 48) {
-    stripes += '<rect x="' + x + '" y="0" width="24" height="26" fill="' + (i % 2 ? gold : accent) + '"/>';
-    stripes += '<rect x="' + x + '" y="' + (H - 26) + '" width="24" height="26" fill="' + (i % 2 ? accent : gold) + '"/>';
-  }
-  const cx = W / 2, cy = H / 2;
-  return '<rect width="' + W + '" height="' + H + '" fill="' + t.paper + '"/>'
-    + '<rect x="0" y="0" width="' + W + '" height="26" fill="' + mid + '"/>'
-    + '<rect x="0" y="' + (H - 26) + '" width="' + W + '" height="26" fill="' + mid + '"/>'
-    + '<g>' + stripes + '</g>'
-    + '<rect x="56" y="70" width="' + (W - 112) + '" height="' + (H - 140) + '" fill="none" stroke="' + t.frame + '" stroke-width="4"/>'
-    + '<rect x="72" y="86" width="' + (W - 144) + '" height="' + (H - 172) + '" fill="none" stroke="' + t.rule + '" stroke-width="1.6" stroke-dasharray="10 8" opacity="0.8"/>'
-    + '<g stroke="' + t.ruleSoft + '" stroke-width="2">'
-    + '<line x1="' + (cx - 26) + '" y1="' + cy + '" x2="' + (cx + 26) + '" y2="' + cy + '"/>'
-    + '<line x1="' + cx + '" y1="' + (cy - 26) + '" x2="' + cx + '" y2="' + (cy + 26) + '"/>'
-    + '</g>';
-}
-
 /**
  * Front face SVG.
  * opts: { size?: '6x4'|'a6', mode?: 'bespoke'|'template', forExport?: boolean }
@@ -316,9 +294,9 @@ export function renderFrontSvg(postcard, opts = {}) {
     ? postcard.name + ' — coloured empty template, front, ' + size.label
     : postcard.name + ' — front, ' + size.label;
   const open = svgOpen(size, 'postcard-svg postcard-face-svg postcard-front-svg mode-' + mode, label, !!opts.forExport);
-  const body = mode === 'template'
-    ? templateFrontBody(postcard, size)
-    : placeArtwork(artworkBody(postcard), size, bg);
+  // Both modes share the full coloured artwork on the front; the coloured empty
+  // template differs only on the back, which is a blank writable postal side.
+  const body = placeArtwork(artworkBody(postcard), size, bg);
   return open + body + '\n</svg>';
 }
 

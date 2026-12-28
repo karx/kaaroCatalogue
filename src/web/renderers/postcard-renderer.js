@@ -210,7 +210,7 @@ export function renderPostcardDetail(mainContent, postcard) {
     + '<button type="button" class="btn btn-secondary postcard-action-btn" id="btn-dl-back">↓ Download Back</button>'
     + '<button type="button" class="btn btn-secondary postcard-action-btn" id="btn-dl-sheet">↓ Download Front + Back Sheet</button>'
     + '</div>'
-    + '<p class="postcard-print-note">Printing opens a two-page layout — page 1 front, page 2 back — at the exact chosen size with hairline crop marks. Choose “Actual size” / 100% scale in the print dialog. The coloured empty template keeps this postcard’s palette and frame, with a blank front and a writable back.</p>'
+    + '<p class="postcard-print-note">Printing opens a two-page layout — page 1 front, page 2 back — at the exact chosen size with hairline crop marks. Choose “Actual size” / 100% scale in the print dialog. The coloured empty template keeps the full coloured front artwork and pairs it with a blank, writable back in this postcard’s palette.</p>'
     + '<p class="postcard-print-status" id="postcard-print-status" role="status" aria-live="polite"></p>'
     + '</div></section>'
 
@@ -255,10 +255,10 @@ export function renderPostcardDetail(mainContent, postcard) {
       c.dataset.size = size.id;
     }
     const template = state.mode === 'template';
-    $('postcard-front-label').textContent = template ? 'FRONT // COLOURED EMPTY TEMPLATE' : 'FRONT // VISUAL SCENE';
+    $('postcard-front-label').textContent = template ? 'FRONT // FULL ARTWORK' : 'FRONT // VISUAL SCENE';
     $('postcard-back-label').textContent = template ? 'BACK // BLANK WRITABLE TEMPLATE' : 'BACK // POSTMARK & NOTE';
     $('postcard-front-desc').textContent = template
-      ? 'A blank front in this postcard’s signature palette and archival frame — ready for your own sketch, photo or note.'
+      ? 'The full coloured postcard artwork, identical to the bespoke front, at the chosen print size.'
       : (postcard.front?.scene || '');
     $('postcard-back-caption').innerHTML = template
       ? '<p class="postcard-scene-desc">A colour-matched empty back: divider, perforated stamp box, airmail rule and blank address lines, ready to write on.</p>'
