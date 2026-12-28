@@ -565,6 +565,14 @@
                 "motif": {
                     "type": "string"
                 },
+                "edition": {
+                    "type": "string",
+                    "description": "Edition marker, e.g. bespoke-kaaro for generated bespoke postcards available from kaaro"
+                },
+                "bespokeBy": {
+                    "type": "string",
+                    "description": "Publisher of a bespoke edition, e.g. kaaro"
+                },
                 "palette": {
                     "type": "array",
                     "items": {
