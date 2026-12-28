@@ -4,7 +4,7 @@
  * Source of truth: src/data/entities/
  * Output: src/data/catalogs/ and src/web/data/catalogs/
  *
- * Run: node scripts/build-catalog.js [--catalog poets|comedy|all]
+ * Run: node scripts/build-catalog.js [--catalog poets|comedy|shabdkosh|postcards|all]
  */
 
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'fs';
@@ -38,8 +38,8 @@ function loadEntities(subdir) {
     .filter(f => f.endsWith('.json'))
     .map(f => readJson(join(dir, f)))
     .sort((a, b) => {
-      const idA = a.entityId || a.videoId || '';
-      const idB = b.entityId || b.videoId || '';
+      const idA = a.entityId || a.videoId || a.workId || '';
+      const idB = b.entityId || b.videoId || b.workId || '';
       return idA.localeCompare(idB);
     });
 }
@@ -51,27 +51,26 @@ function buildPoetsCatalog() {
 
   const entities = loadEntities('poets');
   const works = loadEntities('works');
+  const updatedAt = manifest.updatedAt || manifest.createdAt || '2026-01-04T20:30:00+05:30';
 
-  const catalog = {
+  return {
     '@context': 'https://schema.org',
     catalogId: manifest.catalogId || 'poets-catalog',
     catalogType: 'poets',
     name: manifest.name || 'Indian Kavi Index',
     description: manifest.description || '',
-    createdAt: manifest.createdAt || new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
+    createdAt: manifest.createdAt || updatedAt,
+    updatedAt,
     metadata: {
       ...(manifest.metadata || {}),
       totalEntities: entities.length,
       totalWorks: works.length,
-      lastSync: new Date().toISOString(),
+      lastSync: manifest.metadata?.lastSync || updatedAt,
       generatedBy: 'build-catalog.js',
     },
     entities,
     works,
   };
-
-  return catalog;
 }
 
 function buildComedyCatalog() {
@@ -81,27 +80,78 @@ function buildComedyCatalog() {
 
   const entities = loadEntities('comedy');
   const videos = loadEntities('videos');
+  const updatedAt = manifest.updatedAt || manifest.createdAt || '2026-01-04T20:30:00+05:30';
 
-  const catalog = {
+  return {
     '@context': 'https://schema.org',
     catalogId: manifest.catalogId || 'comedy-catalog',
     catalogType: 'comedy',
     name: manifest.name || 'Global Stand-Up Comedy Index',
     description: manifest.description || '',
-    createdAt: manifest.createdAt || new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
+    createdAt: manifest.createdAt || updatedAt,
+    updatedAt,
     metadata: {
       ...(manifest.metadata || {}),
       totalEntities: entities.length,
       totalVideos: videos.length,
-      lastSync: new Date().toISOString(),
+      lastSync: manifest.metadata?.lastSync || updatedAt,
       generatedBy: 'build-catalog.js',
     },
     entities,
     videos,
   };
+}
 
-  return catalog;
+function buildShabdkoshCatalog() {
+  const manifest = existsSync(join(REGISTRY_DIR, 'shabdkosh-manifest.json'))
+    ? readJson(join(REGISTRY_DIR, 'shabdkosh-manifest.json'))
+    : {};
+
+  const entities = loadEntities('shabdkosh');
+  const updatedAt = manifest.updatedAt || manifest.createdAt || '2026-12-28T14:00:00+05:30';
+
+  return {
+    '@context': 'https://schema.org',
+    catalogId: manifest.catalogId || 'shabdkosh-index-001',
+    catalogType: 'shabdkosh',
+    name: manifest.name || 'शब्दकोष (Shabdkosh)',
+    description: manifest.description || '',
+    createdAt: manifest.createdAt || updatedAt,
+    updatedAt,
+    metadata: {
+      ...(manifest.metadata || {}),
+      totalEntities: entities.length,
+      lastSync: manifest.metadata?.lastSync || updatedAt,
+      generatedBy: 'build-catalog.js',
+    },
+    entities,
+  };
+}
+
+function buildPostcardsCatalog() {
+  const manifest = existsSync(join(REGISTRY_DIR, 'postcards-manifest.json'))
+    ? readJson(join(REGISTRY_DIR, 'postcards-manifest.json'))
+    : {};
+
+  const entities = loadEntities('postcards');
+  const updatedAt = manifest.updatedAt || manifest.createdAt || '2026-12-28T14:00:00+05:30';
+
+  return {
+    '@context': 'https://schema.org',
+    catalogId: manifest.catalogId || 'postcards-index-001',
+    catalogType: 'postcards',
+    name: manifest.name || 'Postcards',
+    description: manifest.description || '',
+    createdAt: manifest.createdAt || updatedAt,
+    updatedAt,
+    metadata: {
+      ...(manifest.metadata || {}),
+      totalEntities: entities.length,
+      lastSync: manifest.metadata?.lastSync || updatedAt,
+      generatedBy: 'build-catalog.js',
+    },
+    entities,
+  };
 }
 
 function writeCatalog(name, catalog) {
@@ -125,13 +175,19 @@ async function main() {
   console.log(`🔨 Building catalog(s): ${target}\n`);
 
   if (target === 'all' || target === 'poets') {
-    const poets = buildPoetsCatalog();
-    writeCatalog('poets', poets);
+    writeCatalog('poets', buildPoetsCatalog());
   }
 
   if (target === 'all' || target === 'comedy') {
-    const comedy = buildComedyCatalog();
-    writeCatalog('comedy', comedy);
+    writeCatalog('comedy', buildComedyCatalog());
+  }
+
+  if (target === 'all' || target === 'shabdkosh') {
+    writeCatalog('shabdkosh', buildShabdkoshCatalog());
+  }
+
+  if (target === 'all' || target === 'postcards') {
+    writeCatalog('postcards', buildPostcardsCatalog());
   }
 
   console.log('\n✅ Build complete.');

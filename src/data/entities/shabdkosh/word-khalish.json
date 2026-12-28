@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-khalish",
+  "name": "ख़लिश",
+  "transliteration": "Khalish",
+  "iast": "ḵẖaliś",
+  "inLanguage": "Urdu / Hindi",
+  "origin": "Persian → Urdu / Hindi",
+  "partOfSpeech": "Noun (feminine)",
+  "etymology": {
+    "roots": [
+      {
+        "term": "خلیدن",
+        "iast": "khalīdan",
+        "meaning": "to prick, pierce"
+      }
+    ],
+    "literal": "a prick, thorn-like sting"
+  },
+  "description": "A lingering prick or quiet ache in the heart; an unresolved pang that stays beneath the surface long after an event passes.",
+  "nuance": "Not dramatic grief, but a fine, persistent thorn — the small regret or unfinished thought that resurfaces in quiet moments.",
+  "example": {
+    "devanagari": "सब कुछ ठीक होने के बाद भी मन में एक हल्की सी ख़लिश रह गई।",
+    "transliteration": "Sab kuch theek hone ke baad bhi man mein ek halki si khalish reh gayi.",
+    "translation": "Even after everything turned out fine, a faint ache lingered in the heart."
+  },
+  "encounterNote": "Classic Urdu ghazal vocabulary for the quiet discomfort that refuses to fully fade.",
+  "keywords": [
+    "ache",
+    "memory",
+    "nuance",
+    "poetry"
+  ],
+  "genre": [
+    "Persian → Urdu / Hindi",
+    "Emotion"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

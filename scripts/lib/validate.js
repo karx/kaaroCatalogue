@@ -205,3 +205,103 @@ export function findFuzzyNameCollisions(entities, threshold = 0.8) {
   }
   return warnings;
 }
+
+// ---------------------------------------------------------------------------
+// Shabdkosh (DefinedTerm) validators
+// ---------------------------------------------------------------------------
+
+/**
+ * Validates required fields on a Shabdkosh word entity (DefinedTerm).
+ * Returns an array of error strings (empty = valid).
+ */
+export function validateShabdkoshEntity(entity, filePath) {
+  const errors = [];
+  const id = entity.entityId;
+  const file = filePath;
+
+  if (!id) {
+    errors.push(`${file}: missing entityId`);
+    return errors;
+  }
+
+  const expectedFilename = `${id}.json`;
+  if (basename(file) !== expectedFilename) {
+    errors.push(
+      `${file}: entityId "${id}" does not match filename — expected ${expectedFilename}`
+    );
+  }
+
+  if (entity['@type'] !== 'DefinedTerm') {
+    errors.push(`${file}: @type must be "DefinedTerm"`);
+  }
+
+  if (!entity.name) {
+    errors.push(`${file}: missing name (Devanagari headword)`);
+  }
+
+  if (!entity.transliteration) {
+    errors.push(`${file}: missing transliteration`);
+  }
+
+  if (!entity.inLanguage) {
+    errors.push(`${file}: missing inLanguage`);
+  }
+
+  if (!entity.description) {
+    errors.push(`${file}: missing description (meaning)`);
+  }
+
+  if (!Array.isArray(entity.etymology?.roots) || entity.etymology.roots.length === 0) {
+    errors.push(`${file}: missing etymology.roots — at least one root breakdown required`);
+  }
+
+  return errors;
+}
+
+// ---------------------------------------------------------------------------
+// Postcard (VisualArtwork) validators
+// ---------------------------------------------------------------------------
+
+/**
+ * Validates required fields on a Postcard entity (VisualArtwork).
+ * Returns an array of error strings (empty = valid).
+ */
+export function validatePostcardEntity(entity, filePath) {
+  const errors = [];
+  const id = entity.entityId;
+  const file = filePath;
+
+  if (!id) {
+    errors.push(`${file}: missing entityId`);
+    return errors;
+  }
+
+  const expectedFilename = `${id}.json`;
+  if (basename(file) !== expectedFilename) {
+    errors.push(
+      `${file}: entityId "${id}" does not match filename — expected ${expectedFilename}`
+    );
+  }
+
+  if (entity['@type'] !== 'VisualArtwork' || entity.additionalType !== 'Postcard') {
+    errors.push(`${file}: must have @type "VisualArtwork" and additionalType "Postcard"`);
+  }
+
+  if (!entity.name) {
+    errors.push(`${file}: missing name`);
+  }
+
+  if (!entity.location?.name || !entity.location?.region) {
+    errors.push(`${file}: missing location.name or location.region`);
+  }
+
+  if (!entity.front?.scene) {
+    errors.push(`${file}: missing front.scene`);
+  }
+
+  if (!entity.back?.inscription) {
+    errors.push(`${file}: missing back.inscription`);
+  }
+
+  return errors;
+}

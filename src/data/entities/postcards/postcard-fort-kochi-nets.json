@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "additionalType": "Postcard",
+  "entityId": "postcard-fort-kochi-nets",
+  "name": "Fort Kochi Fishing Nets",
+  "subtitle": "Cantilevered teak frames silhouetted over the Arabian Sea",
+  "location": {
+    "name": "Fort Kochi",
+    "region": "Kerala",
+    "country": "India",
+    "coordinates": "9.9658° N, 76.2421° E",
+    "postmark": "KOCHI 682001"
+  },
+  "dateCreated": "2026-06",
+  "era": "Coastal Heritage",
+  "series": "Coastal Postmarks",
+  "motif": "coastal-nets",
+  "palette": [
+    "#091a24",
+    "#00a8cc",
+    "#f9ca24",
+    "#184e77"
+  ],
+  "front": {
+    "scene": "Cantilevered wooden fishing nets balanced with stone counterweights dipping into tidal waters beneath a wide coastal horizon.",
+    "medium": "Maritime line engraving",
+    "aspect": "3:2"
+  },
+  "back": {
+    "salutation": "From the harbour edge,",
+    "inscription": "Salt breeze, counterweight stones, and centuries-old timber mechanics lifting the tide in slow rhythm as ferries cross the channel.",
+    "signoff": "— Postmarked Fort Kochi",
+    "stampLabel": "KERALA • 15₹",
+    "postmarkDate": "JUN 2026"
+  },
+  "keywords": [
+    "kochi",
+    "coast",
+    "craft",
+    "maritime"
+  ],
+  "genre": [
+    "Coastal Postmarks",
+    "Craft"
+  ],
+  "inLanguage": "English"
+}

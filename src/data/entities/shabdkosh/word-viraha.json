@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-viraha",
+  "name": "विरह",
+  "transliteration": "Viraha",
+  "iast": "viraha",
+  "inLanguage": "Hindi",
+  "origin": "Sanskrit → Hindi",
+  "partOfSpeech": "Noun (masculine)",
+  "etymology": {
+    "roots": [
+      {
+        "term": "वि",
+        "iast": "vi-",
+        "meaning": "apart, away"
+      },
+      {
+        "term": "रह्",
+        "iast": "rah",
+        "meaning": "to leave, separate"
+      }
+    ],
+    "literal": "separation, parting"
+  },
+  "description": "Longing in separation; the heightened ache and devotion felt when apart from a beloved person, place, or state of being.",
+  "nuance": "In Bhakti poetry (Meera, Kabir) and classical Indian aesthetics, विरह is not mere absence — it is an active, illuminating fire that deepens love through distance.",
+  "example": {
+    "devanagari": "बरसात की शामें अक्सर पुराने विरह को ताज़ा कर देती हैं।",
+    "transliteration": "Barsaat ki shaamein aksar purane viraha ko taaza kar deti hain.",
+    "translation": "Monsoon evenings often reawaken old longing in separation."
+  },
+  "encounterNote": "Recurring motif across Bhakti dohas and monsoon ragas.",
+  "keywords": [
+    "longing",
+    "separation",
+    "poetry",
+    "devotion"
+  ],
+  "genre": [
+    "Sanskrit → Hindi",
+    "Poetics"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

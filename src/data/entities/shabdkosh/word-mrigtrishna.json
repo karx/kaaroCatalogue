@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-mrigtrishna",
+  "name": "मृगतृष्णा",
+  "transliteration": "Mrigtrishna",
+  "iast": "mṛgatṛṣṇā",
+  "inLanguage": "Hindi",
+  "origin": "Sanskrit → Hindi",
+  "partOfSpeech": "Noun (feminine)",
+  "etymology": {
+    "roots": [
+      {
+        "term": "मृग",
+        "iast": "mṛga",
+        "meaning": "deer"
+      },
+      {
+        "term": "तृष्णा",
+        "iast": "tṛṣṇā",
+        "meaning": "thirst"
+      }
+    ],
+    "literal": "the deer's thirst"
+  },
+  "description": "Mirage; an optical or visual illusion — and by extension, an alluring desire or pursuit that keeps receding as you chase it.",
+  "nuance": "Rooted in the classical image of a desert deer running toward shimmering heat waves mistaken for water. In everyday Hindi and poetry, it names both literal visual mirages and the ache of chasing something always just out of reach.",
+  "example": {
+    "devanagari": "सुबह के कोहरे में दूर की रोशनी किसी मृगतृष्णा सी लगती थी।",
+    "transliteration": "Subah ke kohre mein door ki roshni kisi mrigtrishna si lagti thi.",
+    "translation": "In the morning fog, the distant light felt like a mirage."
+  },
+  "encounterNote": "Spotted over a foggy winter morning — paired with Bill Callahan's One Fine Morning.",
+  "keywords": [
+    "illusion",
+    "longing",
+    "nature",
+    "philosophy"
+  ],
+  "genre": [
+    "Sanskrit → Hindi",
+    "Philosophy"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

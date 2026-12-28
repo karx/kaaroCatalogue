@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-anayas",
+  "name": "अनायास",
+  "transliteration": "Anayas",
+  "iast": "anāyāsa",
+  "inLanguage": "Hindi",
+  "origin": "Sanskrit → Hindi",
+  "partOfSpeech": "Adverb / Adjective",
+  "etymology": {
+    "roots": [
+      {
+        "term": "अन्",
+        "iast": "an-",
+        "meaning": "without, not"
+      },
+      {
+        "term": "आयास",
+        "iast": "āyāsa",
+        "meaning": "effort, exertion"
+      }
+    ],
+    "literal": "without effort"
+  },
+  "description": "Effortlessly, unexpectedly, or out of the blue — something that arrives naturally without strain or deliberate forcing.",
+  "nuance": "Carries a twin shade: both 'without struggle' and 'suddenly, unbidden' — like a smile or a memory surfacing on its own.",
+  "example": {
+    "devanagari": "पुरानी गली से गुज़रते हुए अनायास ही बचपन याद आ गया।",
+    "transliteration": "Purani gali se guzarte hue anayas hi bachpan yaad aa gaya.",
+    "translation": "Walking past the old lane, childhood came rushing back out of the blue."
+  },
+  "encounterNote": "Shows up in Hindi essays and stories whenever memory or insight arrives uninvited.",
+  "keywords": [
+    "serendipity",
+    "effortless",
+    "memory",
+    "presence"
+  ],
+  "genre": [
+    "Sanskrit → Hindi",
+    "Philosophy"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

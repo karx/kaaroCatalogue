@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "additionalType": "Postcard",
+  "entityId": "postcard-hampi-boulders",
+  "name": "Hampi Granite & Tungabhadra",
+  "subtitle": "Balanced Deccan monoliths and Vijayanagara stone mandapas",
+  "location": {
+    "name": "Hampi, Vijayanagara",
+    "region": "Karnataka",
+    "country": "India",
+    "coordinates": "15.3350° N, 76.4600° E",
+    "postmark": "HAMPI 583239"
+  },
+  "dateCreated": "2026-07",
+  "era": "Heritage",
+  "series": "River & Stone",
+  "motif": "granite-boulders",
+  "palette": [
+    "#1c1917",
+    "#d97706",
+    "#fbbf24",
+    "#44403c"
+  ],
+  "front": {
+    "scene": "Warm ochre granite boulders stacked against a wide sky above banana groves and the carved stone pillars of Hampi.",
+    "medium": "Monochrome & ochre woodblock",
+    "aspect": "3:2"
+  },
+  "back": {
+    "salutation": "From the boulder country,",
+    "inscription": "Hard to tell where geology ends and sculpture begins — whole temples carved out of the same warm granite resting on the hills.",
+    "signoff": "— Postmarked Hampi",
+    "stampLabel": "KARNATAKA • 15₹",
+    "postmarkDate": "JUL 2026"
+  },
+  "keywords": [
+    "hampi",
+    "stone",
+    "heritage",
+    "landscape"
+  ],
+  "genre": [
+    "River & Stone",
+    "Landscape"
+  ],
+  "inLanguage": "English"
+}

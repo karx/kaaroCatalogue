@@ -1,0 +1,507 @@
+{
+  "@context": "https://schema.org",
+  "catalogId": "shabdkosh-index-001",
+  "catalogType": "shabdkosh",
+  "name": "शब्दकोष (Shabdkosh)",
+  "description": "A living cultural wordbook of evocative Hindi, Urdu, and Sanskrit words encountered in conversations, songs, foggy mornings, and poetry.",
+  "createdAt": "2026-12-28T14:00:00+05:30",
+  "updatedAt": "2026-12-28T14:00:00+05:30",
+  "metadata": {
+    "sources": [
+      "Personal Field Notes",
+      "Classical Sanskrit & Hindustani Etymology",
+      "Rekhta & Spoken Usage"
+    ],
+    "totalEntities": 11,
+    "lastSync": "2026-12-28T14:00:00+05:30",
+    "generatedBy": "build-catalog.js"
+  },
+  "entities": [
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-anayas",
+      "name": "अनायास",
+      "transliteration": "Anayas",
+      "iast": "anāyāsa",
+      "inLanguage": "Hindi",
+      "origin": "Sanskrit → Hindi",
+      "partOfSpeech": "Adverb / Adjective",
+      "etymology": {
+        "roots": [
+          {
+            "term": "अन्",
+            "iast": "an-",
+            "meaning": "without, not"
+          },
+          {
+            "term": "आयास",
+            "iast": "āyāsa",
+            "meaning": "effort, exertion"
+          }
+        ],
+        "literal": "without effort"
+      },
+      "description": "Effortlessly, unexpectedly, or out of the blue — something that arrives naturally without strain or deliberate forcing.",
+      "nuance": "Carries a twin shade: both 'without struggle' and 'suddenly, unbidden' — like a smile or a memory surfacing on its own.",
+      "example": {
+        "devanagari": "पुरानी गली से गुज़रते हुए अनायास ही बचपन याद आ गया।",
+        "transliteration": "Purani gali se guzarte hue anayas hi bachpan yaad aa gaya.",
+        "translation": "Walking past the old lane, childhood came rushing back out of the blue."
+      },
+      "encounterNote": "Shows up in Hindi essays and stories whenever memory or insight arrives uninvited.",
+      "keywords": [
+        "serendipity",
+        "effortless",
+        "memory",
+        "presence"
+      ],
+      "genre": [
+        "Sanskrit → Hindi",
+        "Philosophy"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-awaargi",
+      "name": "आवारगी",
+      "transliteration": "Awaargi",
+      "iast": "āwārgī",
+      "inLanguage": "Urdu / Hindi",
+      "origin": "Persian → Urdu / Hindi",
+      "partOfSpeech": "Noun (feminine)",
+      "etymology": {
+        "roots": [
+          {
+            "term": "آواره",
+            "iast": "āwāra",
+            "meaning": "wanderer, adrift"
+          },
+          {
+            "term": "-गी",
+            "iast": "-gī",
+            "meaning": "state or quality of"
+          }
+        ],
+        "literal": "the state of wandering"
+      },
+      "description": "Soulful wandering; drifting through streets, hills, or thoughts without a fixed itinerary — equal parts freedom and restlessness.",
+      "nuance": "In everyday speech it can tease someone for roaming aimlessly, yet in ghazals (like Ghulam Ali's iconic 'आवारगी') it becomes a romantic badge of untethered wandering.",
+      "example": {
+        "devanagari": "नए शहर को समझने का सबसे अच्छा तरीका है बेफिक्र आवारगी।",
+        "transliteration": "Naye sheher ko samajhne ka sabse achha tareeka hai befikr awaargi.",
+        "translation": "The best way to understand a new city is carefree wandering."
+      },
+      "encounterNote": "Captures the exact feeling of walking a hill town or an unfamiliar neighborhood with no map.",
+      "keywords": [
+        "wandering",
+        "travel",
+        "freedom",
+        "poetry"
+      ],
+      "genre": [
+        "Persian → Urdu / Hindi",
+        "Poetics"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-itminaan",
+      "name": "इत्मीनान",
+      "transliteration": "Itminaan",
+      "iast": "itmīnān",
+      "inLanguage": "Urdu / Hindi",
+      "origin": "Arabic → Urdu / Hindi",
+      "partOfSpeech": "Noun (masculine)",
+      "etymology": {
+        "roots": [
+          {
+            "term": "طمأن",
+            "iast": "ṭ-m-ʾ-n",
+            "meaning": "to be calm, tranquil, reassured"
+          }
+        ],
+        "literal": "tranquility, quiet assurance"
+      },
+      "description": "Unhurried calm and quiet assurance; the luxury of taking your time with complete ease and peace of mind.",
+      "nuance": "Used lovingly in everyday Hindustani — 'इत्मीनान से बैठो' means not just 'sit down', but 'settle in without rushing, there is no hurry here.'",
+      "example": {
+        "devanagari": "चाय बनाओ, आज इत्मीनान से बात करेंगे।",
+        "transliteration": "Chai banao, aaj itminaan se baat karenge.",
+        "translation": "Make some chai — today we'll talk unhurriedly, at complete ease."
+      },
+      "encounterNote": "One of the warmest words in conversational Hindustani for slowing a room down.",
+      "keywords": [
+        "calm",
+        "stillness",
+        "conversation",
+        "presence"
+      ],
+      "genre": [
+        "Arabic → Urdu / Hindi",
+        "Stillness"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-jigyasa",
+      "name": "जिज्ञासा",
+      "transliteration": "Jigyasa",
+      "iast": "jijñāsā",
+      "inLanguage": "Hindi",
+      "origin": "Sanskrit → Hindi",
+      "partOfSpeech": "Noun (feminine)",
+      "etymology": {
+        "roots": [
+          {
+            "term": "ज्ञा",
+            "iast": "jñā",
+            "meaning": "to know"
+          },
+          {
+            "term": "-सा",
+            "iast": "-sā",
+            "meaning": "desiderative suffix (desire to)"
+          }
+        ],
+        "literal": "the desire to know"
+      },
+      "description": "Deep curiosity; an active, restless thirst to inquire, investigate, and understand how things work.",
+      "nuance": "In Sanskrit philosophical tradition (e.g., Brahma-jijñāsā), जिज्ञासा is the spark that begins every serious inquiry — sharper and more committed than idle curiosity.",
+      "example": {
+        "devanagari": "सच्ची जिज्ञासा ही हर नई खोज की पहली सीढ़ी होती है।",
+        "transliteration": "Sachchi jigyasa hi har nayi khoj ki pehli seedhi hoti hai.",
+        "translation": "Genuine curiosity is the first step of every new discovery."
+      },
+      "encounterNote": "The driving word behind tinkering, deep dives, and late-night rabbit holes.",
+      "keywords": [
+        "curiosity",
+        "inquiry",
+        "philosophy",
+        "knowledge"
+      ],
+      "genre": [
+        "Sanskrit → Hindi",
+        "Philosophy"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-kashish",
+      "name": "कशिश",
+      "transliteration": "Kashish",
+      "iast": "kaśiś",
+      "inLanguage": "Urdu / Hindi",
+      "origin": "Persian → Urdu / Hindi",
+      "partOfSpeech": "Noun (feminine)",
+      "etymology": {
+        "roots": [
+          {
+            "term": "کشیدن",
+            "iast": "kashīdan",
+            "meaning": "to pull, draw toward"
+          }
+        ],
+        "literal": "pull, attraction"
+      },
+      "description": "Magnetic pull; an unspoken allure or quiet gravity that draws you toward a voice, melody, place, or person.",
+      "nuance": "Softer and more atmospheric than mere attraction — कशिश implies a subtle tether you feel before you can explain it.",
+      "example": {
+        "devanagari": "उसकी आवाज़ में एक अजीब सी कशिश है।",
+        "transliteration": "Uski aawaaz mein ek ajeeb si kashish hai.",
+        "translation": "There is a strange, magnetic pull in their voice."
+      },
+      "encounterNote": "Heard often in late-night ghazals and quiet conversations about what makes a song stick.",
+      "keywords": [
+        "allure",
+        "gravity",
+        "poetry",
+        "music"
+      ],
+      "genre": [
+        "Persian → Urdu / Hindi",
+        "Emotion"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-khalish",
+      "name": "ख़लिश",
+      "transliteration": "Khalish",
+      "iast": "ḵẖaliś",
+      "inLanguage": "Urdu / Hindi",
+      "origin": "Persian → Urdu / Hindi",
+      "partOfSpeech": "Noun (feminine)",
+      "etymology": {
+        "roots": [
+          {
+            "term": "خلیدن",
+            "iast": "khalīdan",
+            "meaning": "to prick, pierce"
+          }
+        ],
+        "literal": "a prick, thorn-like sting"
+      },
+      "description": "A lingering prick or quiet ache in the heart; an unresolved pang that stays beneath the surface long after an event passes.",
+      "nuance": "Not dramatic grief, but a fine, persistent thorn — the small regret or unfinished thought that resurfaces in quiet moments.",
+      "example": {
+        "devanagari": "सब कुछ ठीक होने के बाद भी मन में एक हल्की सी ख़लिश रह गई।",
+        "transliteration": "Sab kuch theek hone ke baad bhi man mein ek halki si khalish reh gayi.",
+        "translation": "Even after everything turned out fine, a faint ache lingered in the heart."
+      },
+      "encounterNote": "Classic Urdu ghazal vocabulary for the quiet discomfort that refuses to fully fade.",
+      "keywords": [
+        "ache",
+        "memory",
+        "nuance",
+        "poetry"
+      ],
+      "genre": [
+        "Persian → Urdu / Hindi",
+        "Emotion"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-maun",
+      "name": "मौन",
+      "transliteration": "Maun",
+      "iast": "mauna",
+      "inLanguage": "Hindi",
+      "origin": "Sanskrit → Hindi",
+      "partOfSpeech": "Noun (masculine) / Adjective",
+      "etymology": {
+        "roots": [
+          {
+            "term": "मुनि",
+            "iast": "muni",
+            "meaning": "sage, silent contemplative"
+          }
+        ],
+        "literal": "the state of a muni (sage)"
+      },
+      "description": "Intentional, resonant silence — not merely the absence of noise, but a chosen stillness that holds weight and clarity.",
+      "nuance": "Unlike सन्नाटा (eerie quiet) or चुप्पी (keeping quiet), मौन carries dignity and inward attention.",
+      "example": {
+        "devanagari": "कई बार शब्दों से ज़्यादा गहरा अर्थ मौन में छिपा होता है।",
+        "transliteration": "Kai baar shabdon se zyada gehra arth maun mein chhipa hota hai.",
+        "translation": "Often, a deeper meaning than words can carry lies hidden in silence."
+      },
+      "encounterNote": "Heard in mountain mornings and contemplative Hindi prose alike.",
+      "keywords": [
+        "silence",
+        "stillness",
+        "philosophy",
+        "presence"
+      ],
+      "genre": [
+        "Sanskrit → Hindi",
+        "Stillness"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-mrigtrishna",
+      "name": "मृगतृष्णा",
+      "transliteration": "Mrigtrishna",
+      "iast": "mṛgatṛṣṇā",
+      "inLanguage": "Hindi",
+      "origin": "Sanskrit → Hindi",
+      "partOfSpeech": "Noun (feminine)",
+      "etymology": {
+        "roots": [
+          {
+            "term": "मृग",
+            "iast": "mṛga",
+            "meaning": "deer"
+          },
+          {
+            "term": "तृष्णा",
+            "iast": "tṛṣṇā",
+            "meaning": "thirst"
+          }
+        ],
+        "literal": "the deer's thirst"
+      },
+      "description": "Mirage; an optical or visual illusion — and by extension, an alluring desire or pursuit that keeps receding as you chase it.",
+      "nuance": "Rooted in the classical image of a desert deer running toward shimmering heat waves mistaken for water. In everyday Hindi and poetry, it names both literal visual mirages and the ache of chasing something always just out of reach.",
+      "example": {
+        "devanagari": "सुबह के कोहरे में दूर की रोशनी किसी मृगतृष्णा सी लगती थी।",
+        "transliteration": "Subah ke kohre mein door ki roshni kisi mrigtrishna si lagti thi.",
+        "translation": "In the morning fog, the distant light felt like a mirage."
+      },
+      "encounterNote": "Spotted over a foggy winter morning — paired with Bill Callahan's One Fine Morning.",
+      "keywords": [
+        "illusion",
+        "longing",
+        "nature",
+        "philosophy"
+      ],
+      "genre": [
+        "Sanskrit → Hindi",
+        "Philosophy"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-rubaru",
+      "name": "रूबरू",
+      "transliteration": "Rubaru",
+      "iast": "rū-ba-rū",
+      "inLanguage": "Urdu / Hindi",
+      "origin": "Persian → Urdu / Hindi",
+      "partOfSpeech": "Adverb / Adjective",
+      "etymology": {
+        "roots": [
+          {
+            "term": "रू",
+            "iast": "rū",
+            "meaning": "face"
+          },
+          {
+            "term": "ब",
+            "iast": "ba",
+            "meaning": "to, with"
+          },
+          {
+            "term": "रू",
+            "iast": "rū",
+            "meaning": "face"
+          }
+        ],
+        "literal": "face to face"
+      },
+      "description": "Face to face; in direct, unmediated presence of another person, a place, or an undeniable truth.",
+      "nuance": "Brings immediacy and honesty — standing रूबरू means no screens, no distance, and no excuses between you and what's in front of you.",
+      "example": {
+        "devanagari": "बरसों बाद पुराने दोस्त से रूबरू मिलकर वक्त थम सा गया।",
+        "transliteration": "Barson baad purane dost se rubaru milkar waqt tham sa gaya.",
+        "translation": "Meeting an old friend face to face after years made time seem to stand still."
+      },
+      "encounterNote": "Favored in Hindi/Urdu cinema and conversation for moments of real presence.",
+      "keywords": [
+        "presence",
+        "encounter",
+        "conversation",
+        "honesty"
+      ],
+      "genre": [
+        "Persian → Urdu / Hindi",
+        "Presence"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-tasawwur",
+      "name": "तसव्वुर",
+      "transliteration": "Tasawwur",
+      "iast": "taṣawwur",
+      "inLanguage": "Urdu / Hindi",
+      "origin": "Arabic → Urdu / Hindi",
+      "partOfSpeech": "Noun (masculine)",
+      "etymology": {
+        "roots": [
+          {
+            "term": "صور",
+            "iast": "ṣ-w-r",
+            "meaning": "to shape, form, picture"
+          }
+        ],
+        "literal": "forming an image in the mind"
+      },
+      "description": "Imagination; the act of conjuring a vivid image, scene, or presence in the mind's eye.",
+      "nuance": "More visual and intimate than abstract 'imagination' — तसव्वुर is picturing someone's face or a distant place so clearly it almost enters the room.",
+      "example": {
+        "devanagari": "ख़ामोश रात में पहाड़ों का तसव्वुर ही सुकून दे जाता है।",
+        "transliteration": "Khamosh raat mein pahadon ka tasawwur hi sukoon de jaata hai.",
+        "translation": "On a quiet night, merely picturing the mountains brings calm."
+      },
+      "encounterNote": "A staple of Urdu verse from Ghalib to Faiz — where imagination meets memory.",
+      "keywords": [
+        "imagination",
+        "vision",
+        "poetry",
+        "memory"
+      ],
+      "genre": [
+        "Arabic → Urdu / Hindi",
+        "Poetics"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTerm",
+      "entityId": "word-viraha",
+      "name": "विरह",
+      "transliteration": "Viraha",
+      "iast": "viraha",
+      "inLanguage": "Hindi",
+      "origin": "Sanskrit → Hindi",
+      "partOfSpeech": "Noun (masculine)",
+      "etymology": {
+        "roots": [
+          {
+            "term": "वि",
+            "iast": "vi-",
+            "meaning": "apart, away"
+          },
+          {
+            "term": "रह्",
+            "iast": "rah",
+            "meaning": "to leave, separate"
+          }
+        ],
+        "literal": "separation, parting"
+      },
+      "description": "Longing in separation; the heightened ache and devotion felt when apart from a beloved person, place, or state of being.",
+      "nuance": "In Bhakti poetry (Meera, Kabir) and classical Indian aesthetics, विरह is not mere absence — it is an active, illuminating fire that deepens love through distance.",
+      "example": {
+        "devanagari": "बरसात की शामें अक्सर पुराने विरह को ताज़ा कर देती हैं।",
+        "transliteration": "Barsaat ki shaamein aksar purane viraha ko taaza kar deti hain.",
+        "translation": "Monsoon evenings often reawaken old longing in separation."
+      },
+      "encounterNote": "Recurring motif across Bhakti dohas and monsoon ragas.",
+      "keywords": [
+        "longing",
+        "separation",
+        "poetry",
+        "devotion"
+      ],
+      "genre": [
+        "Sanskrit → Hindi",
+        "Poetics"
+      ],
+      "inDefinedTermSet": "shabdkosh-index-001",
+      "dateAdded": "2026-12-28"
+    }
+  ]
+}

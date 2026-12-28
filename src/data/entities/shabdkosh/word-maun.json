@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-maun",
+  "name": "मौन",
+  "transliteration": "Maun",
+  "iast": "mauna",
+  "inLanguage": "Hindi",
+  "origin": "Sanskrit → Hindi",
+  "partOfSpeech": "Noun (masculine) / Adjective",
+  "etymology": {
+    "roots": [
+      {
+        "term": "मुनि",
+        "iast": "muni",
+        "meaning": "sage, silent contemplative"
+      }
+    ],
+    "literal": "the state of a muni (sage)"
+  },
+  "description": "Intentional, resonant silence — not merely the absence of noise, but a chosen stillness that holds weight and clarity.",
+  "nuance": "Unlike सन्नाटा (eerie quiet) or चुप्पी (keeping quiet), मौन carries dignity and inward attention.",
+  "example": {
+    "devanagari": "कई बार शब्दों से ज़्यादा गहरा अर्थ मौन में छिपा होता है।",
+    "transliteration": "Kai baar shabdon se zyada gehra arth maun mein chhipa hota hai.",
+    "translation": "Often, a deeper meaning than words can carry lies hidden in silence."
+  },
+  "encounterNote": "Heard in mountain mornings and contemplative Hindi prose alike.",
+  "keywords": [
+    "silence",
+    "stillness",
+    "philosophy",
+    "presence"
+  ],
+  "genre": [
+    "Sanskrit → Hindi",
+    "Stillness"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

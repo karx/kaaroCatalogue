@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-kashish",
+  "name": "कशिश",
+  "transliteration": "Kashish",
+  "iast": "kaśiś",
+  "inLanguage": "Urdu / Hindi",
+  "origin": "Persian → Urdu / Hindi",
+  "partOfSpeech": "Noun (feminine)",
+  "etymology": {
+    "roots": [
+      {
+        "term": "کشیدن",
+        "iast": "kashīdan",
+        "meaning": "to pull, draw toward"
+      }
+    ],
+    "literal": "pull, attraction"
+  },
+  "description": "Magnetic pull; an unspoken allure or quiet gravity that draws you toward a voice, melody, place, or person.",
+  "nuance": "Softer and more atmospheric than mere attraction — कशिश implies a subtle tether you feel before you can explain it.",
+  "example": {
+    "devanagari": "उसकी आवाज़ में एक अजीब सी कशिश है।",
+    "transliteration": "Uski aawaaz mein ek ajeeb si kashish hai.",
+    "translation": "There is a strange, magnetic pull in their voice."
+  },
+  "encounterNote": "Heard often in late-night ghazals and quiet conversations about what makes a song stick.",
+  "keywords": [
+    "allure",
+    "gravity",
+    "poetry",
+    "music"
+  ],
+  "genre": [
+    "Persian → Urdu / Hindi",
+    "Emotion"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

@@ -13,6 +13,8 @@ import {
   checkDuplicateSameAs,
   nameSimilarity,
   findFuzzyNameCollisions,
+  validateShabdkoshEntity,
+  validatePostcardEntity,
 } from '../lib/validate.js';
 
 // ---------------------------------------------------------------------------
@@ -342,5 +344,87 @@ describe('findFuzzyNameCollisions', () => {
 
   it('handles empty list', () => {
     assert.deepEqual(findFuzzyNameCollisions([]), []);
+  });
+});
+
+describe('validateShabdkoshEntity', () => {
+  const validWord = {
+    '@type': 'DefinedTerm',
+    entityId: 'word-mrigtrishna',
+    name: 'मृगतृष्णा',
+    transliteration: 'Mrigtrishna',
+    inLanguage: 'Hindi',
+    description: 'Mirage; visual illusion.',
+    etymology: {
+      roots: [{ term: 'मृग', meaning: 'deer' }, { term: 'तृष्णा', meaning: 'thirst' }],
+      literal: "the deer's thirst",
+    },
+  };
+
+  it('passes a fully valid shabdkosh word', () => {
+    const errors = validateShabdkoshEntity(validWord, 'shabdkosh/word-mrigtrishna.json');
+    assert.deepEqual(errors, []);
+  });
+
+  it('errors when entityId is missing', () => {
+    const { entityId, ...noId } = validWord;
+    const errors = validateShabdkoshEntity(noId, 'shabdkosh/word-mrigtrishna.json');
+    assert.equal(errors.length, 1);
+    assert.match(errors[0], /missing entityId/);
+  });
+
+  it('errors when entityId does not match filename', () => {
+    const errors = validateShabdkoshEntity(validWord, 'shabdkosh/word-other.json');
+    assert.ok(errors.some(e => e.includes('does not match filename')));
+  });
+
+  it('errors when @type is not DefinedTerm', () => {
+    const errors = validateShabdkoshEntity({ ...validWord, '@type': 'Thing' }, 'shabdkosh/word-mrigtrishna.json');
+    assert.ok(errors.some(e => e.includes('DefinedTerm')));
+  });
+
+  it('errors when etymology.roots is missing or empty', () => {
+    const errors = validateShabdkoshEntity({ ...validWord, etymology: { roots: [] } }, 'shabdkosh/word-mrigtrishna.json');
+    assert.ok(errors.some(e => e.includes('etymology.roots')));
+  });
+});
+
+describe('validatePostcardEntity', () => {
+  const validPostcard = {
+    '@type': 'VisualArtwork',
+    additionalType: 'Postcard',
+    entityId: 'postcard-bir-kangra-valley',
+    name: 'Bir & Kangra Valley Dusk',
+    location: { name: 'Bir, Kangra Valley', region: 'Himachal Pradesh', country: 'India' },
+    front: { scene: 'Dhauladhar ridgeline at dusk.' },
+    back: { inscription: 'Cold air and warm chai.' },
+  };
+
+  it('passes a fully valid postcard', () => {
+    const errors = validatePostcardEntity(validPostcard, 'postcards/postcard-bir-kangra-valley.json');
+    assert.deepEqual(errors, []);
+  });
+
+  it('errors when entityId is missing', () => {
+    const { entityId, ...noId } = validPostcard;
+    const errors = validatePostcardEntity(noId, 'postcards/postcard-bir-kangra-valley.json');
+    assert.equal(errors.length, 1);
+    assert.match(errors[0], /missing entityId/);
+  });
+
+  it('errors when entityId does not match filename', () => {
+    const errors = validatePostcardEntity(validPostcard, 'postcards/postcard-other.json');
+    assert.ok(errors.some(e => e.includes('does not match filename')));
+  });
+
+  it('errors when @type or additionalType is wrong', () => {
+    const errors = validatePostcardEntity({ ...validPostcard, additionalType: 'Poster' }, 'postcards/postcard-bir-kangra-valley.json');
+    assert.ok(errors.some(e => e.includes('VisualArtwork')));
+  });
+
+  it('errors when front.scene or back.inscription is missing', () => {
+    const errors = validatePostcardEntity({ ...validPostcard, front: {}, back: {} }, 'postcards/postcard-bir-kangra-valley.json');
+    assert.ok(errors.some(e => e.includes('front.scene')));
+    assert.ok(errors.some(e => e.includes('back.inscription')));
   });
 });

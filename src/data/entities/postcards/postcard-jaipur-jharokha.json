@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "additionalType": "Postcard",
+  "entityId": "postcard-jaipur-jharokha",
+  "name": "Jaipur Jharokha Lattice",
+  "subtitle": "Terracotta sandstone honeycombs catching desert breeze",
+  "location": {
+    "name": "Badi Chaupar, Jaipur",
+    "region": "Rajasthan",
+    "country": "India",
+    "coordinates": "26.9239° N, 75.8267° E",
+    "postmark": "JAIPUR 302002"
+  },
+  "dateCreated": "2026-09",
+  "era": "Heritage",
+  "series": "Heritage Geometry",
+  "motif": "jharokha-grid",
+  "palette": [
+    "#2b161b",
+    "#e07a5f",
+    "#f2cc8f",
+    "#6d2e46"
+  ],
+  "front": {
+    "scene": "Rhythmic rows of carved terracotta jharokha bays and jaali latticework casting crisp geometric shadows across a sunlit facade.",
+    "medium": "Risograph print",
+    "aspect": "3:2"
+  },
+  "back": {
+    "salutation": "From the Pink City,",
+    "inscription": "Every window is a passive cooling engine disguised as lacework — terracotta geometry built to turn desert wind into shade.",
+    "signoff": "— Postmarked Jaipur",
+    "stampLabel": "RAJASTHAN • 15₹",
+    "postmarkDate": "SEP 2026"
+  },
+  "keywords": [
+    "jaipur",
+    "geometry",
+    "architecture",
+    "craft"
+  ],
+  "genre": [
+    "Heritage Geometry",
+    "Architecture"
+  ],
+  "inLanguage": "English"
+}

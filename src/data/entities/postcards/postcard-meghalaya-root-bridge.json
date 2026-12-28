@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "additionalType": "Postcard",
+  "entityId": "postcard-meghalaya-root-bridge",
+  "name": "Nongriat Living Root Bridge",
+  "subtitle": "Woven Ficus elastica roots spanning a monsoon stream",
+  "location": {
+    "name": "Nongriat, East Khasi Hills",
+    "region": "Meghalaya",
+    "country": "India",
+    "coordinates": "25.2508° N, 91.6714° E",
+    "postmark": "SOHRA 793108"
+  },
+  "dateCreated": "2026-08",
+  "era": "Living Heritage",
+  "series": "Living Craft",
+  "motif": "root-bridge",
+  "palette": [
+    "#0b1f16",
+    "#00ff85",
+    "#52b788",
+    "#1b4332"
+  ],
+  "front": {
+    "scene": "Two tiers of braided aerial rubber-fig roots arching over emerald mountain water, framed by cloud forest ferns.",
+    "medium": "Botanical ink study",
+    "aspect": "3:2"
+  },
+  "back": {
+    "salutation": "Three thousand steps down,",
+    "inscription": "A bridge that grows stronger with every monsoon instead of rusting — infrastructure braided patiently across generations.",
+    "signoff": "— Postmarked Sohra",
+    "stampLabel": "MEGHALAYA • 15₹",
+    "postmarkDate": "AUG 2026"
+  },
+  "keywords": [
+    "meghalaya",
+    "craft",
+    "forest",
+    "nature"
+  ],
+  "genre": [
+    "Living Craft",
+    "Landscape"
+  ],
+  "inLanguage": "English"
+}

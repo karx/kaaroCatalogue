@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-awaargi",
+  "name": "आवारगी",
+  "transliteration": "Awaargi",
+  "iast": "āwārgī",
+  "inLanguage": "Urdu / Hindi",
+  "origin": "Persian → Urdu / Hindi",
+  "partOfSpeech": "Noun (feminine)",
+  "etymology": {
+    "roots": [
+      {
+        "term": "آواره",
+        "iast": "āwāra",
+        "meaning": "wanderer, adrift"
+      },
+      {
+        "term": "-गी",
+        "iast": "-gī",
+        "meaning": "state or quality of"
+      }
+    ],
+    "literal": "the state of wandering"
+  },
+  "description": "Soulful wandering; drifting through streets, hills, or thoughts without a fixed itinerary — equal parts freedom and restlessness.",
+  "nuance": "In everyday speech it can tease someone for roaming aimlessly, yet in ghazals (like Ghulam Ali's iconic 'आवारगी') it becomes a romantic badge of untethered wandering.",
+  "example": {
+    "devanagari": "नए शहर को समझने का सबसे अच्छा तरीका है बेफिक्र आवारगी।",
+    "transliteration": "Naye sheher ko samajhne ka sabse achha tareeka hai befikr awaargi.",
+    "translation": "The best way to understand a new city is carefree wandering."
+  },
+  "encounterNote": "Captures the exact feeling of walking a hill town or an unfamiliar neighborhood with no map.",
+  "keywords": [
+    "wandering",
+    "travel",
+    "freedom",
+    "poetry"
+  ],
+  "genre": [
+    "Persian → Urdu / Hindi",
+    "Poetics"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}
