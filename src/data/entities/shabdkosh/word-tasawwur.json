@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-tasawwur",
+  "name": "तसव्वुर",
+  "transliteration": "Tasawwur",
+  "iast": "taṣawwur",
+  "inLanguage": "Urdu / Hindi",
+  "origin": "Arabic → Urdu / Hindi",
+  "partOfSpeech": "Noun (masculine)",
+  "etymology": {
+    "roots": [
+      {
+        "term": "صور",
+        "iast": "ṣ-w-r",
+        "meaning": "to shape, form, picture"
+      }
+    ],
+    "literal": "forming an image in the mind"
+  },
+  "description": "Imagination; the act of conjuring a vivid image, scene, or presence in the mind's eye.",
+  "nuance": "More visual and intimate than abstract 'imagination' — तसव्वुर is picturing someone's face or a distant place so clearly it almost enters the room.",
+  "example": {
+    "devanagari": "ख़ामोश रात में पहाड़ों का तसव्वुर ही सुकून दे जाता है।",
+    "transliteration": "Khamosh raat mein pahadon ka tasawwur hi sukoon de jaata hai.",
+    "translation": "On a quiet night, merely picturing the mountains brings calm."
+  },
+  "encounterNote": "A staple of Urdu verse from Ghalib to Faiz — where imagination meets memory.",
+  "keywords": [
+    "imagination",
+    "vision",
+    "poetry",
+    "memory"
+  ],
+  "genre": [
+    "Arabic → Urdu / Hindi",
+    "Poetics"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

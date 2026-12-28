@@ -1,0 +1,17 @@
+{
+  "catalogId": "shabdkosh-index-001",
+  "catalogType": "shabdkosh",
+  "name": "शब्दकोष (Shabdkosh)",
+  "description": "A living cultural wordbook of evocative Hindi, Urdu, and Sanskrit words encountered in conversations, songs, foggy mornings, and poetry.",
+  "createdAt": "2026-12-28T14:00:00+05:30",
+  "updatedAt": "2026-12-28T14:00:00+05:30",
+  "metadata": {
+    "sources": [
+      "Personal Field Notes",
+      "Classical Sanskrit & Hindustani Etymology",
+      "Rekhta & Spoken Usage"
+    ],
+    "totalEntities": 11,
+    "lastSync": "2026-12-28T14:00:00+05:30"
+  }
+}

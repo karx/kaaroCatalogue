@@ -1,7 +1,7 @@
 {
   "name": "kaaro-catalogue",
   "version": "1.0.0",
-  "description": "Ecosystem for building, maintaining, analyzing and visualizing catalogs of cultural heritage - focusing on Indian Poetry and Comedy",
+  "description": "Ecosystem for building, maintaining, analyzing and visualizing catalogs of cultural heritage — Indian Poetry, Comedy, Postcards, and Shabdkosh",
   "type": "module",
   "main": "src/mcp-tools/index.js",
   "scripts": {
@@ -20,7 +20,9 @@
     "enrich:comedy": "node src/mcp-tools/enrich-comedy-catalogue.js",
     "list:poets": "node src/mcp-tools/list-poets.js",
     "test": "node --test scripts/__tests__/*.test.js",
-    "re-slug": "node scripts/re-slug-entities.js"
+    "re-slug": "node scripts/re-slug-entities.js",
+    "build:catalog:shabdkosh": "node scripts/build-catalog.js --catalog shabdkosh",
+    "build:catalog:postcards": "node scripts/build-catalog.js --catalog postcards"
   },
   "keywords": [
     "catalog",
@@ -34,7 +36,10 @@
     "digital-humanities",
     "urdu",
     "hindi",
-    "rekhta"
+    "rekhta",
+    "postcards",
+    "shabdkosh",
+    "sanskrit"
   ],
   "author": "Kaaro Catalogue Contributors",
   "license": "MIT",

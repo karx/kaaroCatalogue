@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-jigyasa",
+  "name": "जिज्ञासा",
+  "transliteration": "Jigyasa",
+  "iast": "jijñāsā",
+  "inLanguage": "Hindi",
+  "origin": "Sanskrit → Hindi",
+  "partOfSpeech": "Noun (feminine)",
+  "etymology": {
+    "roots": [
+      {
+        "term": "ज्ञा",
+        "iast": "jñā",
+        "meaning": "to know"
+      },
+      {
+        "term": "-सा",
+        "iast": "-sā",
+        "meaning": "desiderative suffix (desire to)"
+      }
+    ],
+    "literal": "the desire to know"
+  },
+  "description": "Deep curiosity; an active, restless thirst to inquire, investigate, and understand how things work.",
+  "nuance": "In Sanskrit philosophical tradition (e.g., Brahma-jijñāsā), जिज्ञासा is the spark that begins every serious inquiry — sharper and more committed than idle curiosity.",
+  "example": {
+    "devanagari": "सच्ची जिज्ञासा ही हर नई खोज की पहली सीढ़ी होती है।",
+    "transliteration": "Sachchi jigyasa hi har nayi khoj ki pehli seedhi hoti hai.",
+    "translation": "Genuine curiosity is the first step of every new discovery."
+  },
+  "encounterNote": "The driving word behind tinkering, deep dives, and late-night rabbit holes.",
+  "keywords": [
+    "curiosity",
+    "inquiry",
+    "philosophy",
+    "knowledge"
+  ],
+  "genre": [
+    "Sanskrit → Hindi",
+    "Philosophy"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

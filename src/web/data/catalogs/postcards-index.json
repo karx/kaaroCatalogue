@@ -1,0 +1,355 @@
+{
+  "@context": "https://schema.org",
+  "catalogId": "postcards-index-001",
+  "catalogType": "postcards",
+  "name": "Postcards",
+  "description": "Curated visual and written postcards from places, travels, heritage architecture, and living craft — capturing both the front scene and the back postmark.",
+  "createdAt": "2026-12-28T14:00:00+05:30",
+  "updatedAt": "2026-12-28T14:00:00+05:30",
+  "metadata": {
+    "sources": [
+      "Curated Travel & Heritage Archive"
+    ],
+    "totalEntities": 7,
+    "lastSync": "2026-12-28T14:00:00+05:30",
+    "generatedBy": "build-catalog.js"
+  },
+  "entities": [
+    {
+      "@context": "https://schema.org",
+      "@type": "VisualArtwork",
+      "additionalType": "Postcard",
+      "entityId": "postcard-bir-kangra-valley",
+      "name": "Bir & Kangra Valley Dusk",
+      "subtitle": "Paraglider silhouettes over cedar ridges in Himachal Pradesh",
+      "location": {
+        "name": "Bir, Kangra Valley",
+        "region": "Himachal Pradesh",
+        "country": "India",
+        "coordinates": "32.0419° N, 76.7235° E",
+        "postmark": "BIR-BILLING 176077"
+      },
+      "dateCreated": "2026-12",
+      "era": "Contemporary",
+      "series": "Himalayan Notes",
+      "motif": "mountain-dusk",
+      "palette": [
+        "#101828",
+        "#ff6b35",
+        "#f9ca24",
+        "#23395d"
+      ],
+      "front": {
+        "scene": "The Dhauladhar ridgeline catching amber last light while prayer flags flutter above the terraced Kangra valley floor.",
+        "medium": "Geometric relief print",
+        "aspect": "3:2"
+      },
+      "back": {
+        "salutation": "From the valley,",
+        "inscription": "Cold air off the Dhauladhars, warm chai near the landing site, and the sky still holding orange long after sunset.",
+        "signoff": "— Postmarked Bir",
+        "stampLabel": "HIMACHAL • 15₹",
+        "postmarkDate": "DEC 2026"
+      },
+      "keywords": [
+        "himachal",
+        "mountains",
+        "travel",
+        "dusk"
+      ],
+      "genre": [
+        "Himalayan Notes",
+        "Landscape"
+      ],
+      "inLanguage": "English"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VisualArtwork",
+      "additionalType": "Postcard",
+      "entityId": "postcard-fort-kochi-nets",
+      "name": "Fort Kochi Fishing Nets",
+      "subtitle": "Cantilevered teak frames silhouetted over the Arabian Sea",
+      "location": {
+        "name": "Fort Kochi",
+        "region": "Kerala",
+        "country": "India",
+        "coordinates": "9.9658° N, 76.2421° E",
+        "postmark": "KOCHI 682001"
+      },
+      "dateCreated": "2026-06",
+      "era": "Coastal Heritage",
+      "series": "Coastal Postmarks",
+      "motif": "coastal-nets",
+      "palette": [
+        "#091a24",
+        "#00a8cc",
+        "#f9ca24",
+        "#184e77"
+      ],
+      "front": {
+        "scene": "Cantilevered wooden fishing nets balanced with stone counterweights dipping into tidal waters beneath a wide coastal horizon.",
+        "medium": "Maritime line engraving",
+        "aspect": "3:2"
+      },
+      "back": {
+        "salutation": "From the harbour edge,",
+        "inscription": "Salt breeze, counterweight stones, and centuries-old timber mechanics lifting the tide in slow rhythm as ferries cross the channel.",
+        "signoff": "— Postmarked Fort Kochi",
+        "stampLabel": "KERALA • 15₹",
+        "postmarkDate": "JUN 2026"
+      },
+      "keywords": [
+        "kochi",
+        "coast",
+        "craft",
+        "maritime"
+      ],
+      "genre": [
+        "Coastal Postmarks",
+        "Craft"
+      ],
+      "inLanguage": "English"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VisualArtwork",
+      "additionalType": "Postcard",
+      "entityId": "postcard-hampi-boulders",
+      "name": "Hampi Granite & Tungabhadra",
+      "subtitle": "Balanced Deccan monoliths and Vijayanagara stone mandapas",
+      "location": {
+        "name": "Hampi, Vijayanagara",
+        "region": "Karnataka",
+        "country": "India",
+        "coordinates": "15.3350° N, 76.4600° E",
+        "postmark": "HAMPI 583239"
+      },
+      "dateCreated": "2026-07",
+      "era": "Heritage",
+      "series": "River & Stone",
+      "motif": "granite-boulders",
+      "palette": [
+        "#1c1917",
+        "#d97706",
+        "#fbbf24",
+        "#44403c"
+      ],
+      "front": {
+        "scene": "Warm ochre granite boulders stacked against a wide sky above banana groves and the carved stone pillars of Hampi.",
+        "medium": "Monochrome & ochre woodblock",
+        "aspect": "3:2"
+      },
+      "back": {
+        "salutation": "From the boulder country,",
+        "inscription": "Hard to tell where geology ends and sculpture begins — whole temples carved out of the same warm granite resting on the hills.",
+        "signoff": "— Postmarked Hampi",
+        "stampLabel": "KARNATAKA • 15₹",
+        "postmarkDate": "JUL 2026"
+      },
+      "keywords": [
+        "hampi",
+        "stone",
+        "heritage",
+        "landscape"
+      ],
+      "genre": [
+        "River & Stone",
+        "Landscape"
+      ],
+      "inLanguage": "English"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VisualArtwork",
+      "additionalType": "Postcard",
+      "entityId": "postcard-jaipur-jharokha",
+      "name": "Jaipur Jharokha Lattice",
+      "subtitle": "Terracotta sandstone honeycombs catching desert breeze",
+      "location": {
+        "name": "Badi Chaupar, Jaipur",
+        "region": "Rajasthan",
+        "country": "India",
+        "coordinates": "26.9239° N, 75.8267° E",
+        "postmark": "JAIPUR 302002"
+      },
+      "dateCreated": "2026-09",
+      "era": "Heritage",
+      "series": "Heritage Geometry",
+      "motif": "jharokha-grid",
+      "palette": [
+        "#2b161b",
+        "#e07a5f",
+        "#f2cc8f",
+        "#6d2e46"
+      ],
+      "front": {
+        "scene": "Rhythmic rows of carved terracotta jharokha bays and jaali latticework casting crisp geometric shadows across a sunlit facade.",
+        "medium": "Risograph print",
+        "aspect": "3:2"
+      },
+      "back": {
+        "salutation": "From the Pink City,",
+        "inscription": "Every window is a passive cooling engine disguised as lacework — terracotta geometry built to turn desert wind into shade.",
+        "signoff": "— Postmarked Jaipur",
+        "stampLabel": "RAJASTHAN • 15₹",
+        "postmarkDate": "SEP 2026"
+      },
+      "keywords": [
+        "jaipur",
+        "geometry",
+        "architecture",
+        "craft"
+      ],
+      "genre": [
+        "Heritage Geometry",
+        "Architecture"
+      ],
+      "inLanguage": "English"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VisualArtwork",
+      "additionalType": "Postcard",
+      "entityId": "postcard-meghalaya-root-bridge",
+      "name": "Nongriat Living Root Bridge",
+      "subtitle": "Woven Ficus elastica roots spanning a monsoon stream",
+      "location": {
+        "name": "Nongriat, East Khasi Hills",
+        "region": "Meghalaya",
+        "country": "India",
+        "coordinates": "25.2508° N, 91.6714° E",
+        "postmark": "SOHRA 793108"
+      },
+      "dateCreated": "2026-08",
+      "era": "Living Heritage",
+      "series": "Living Craft",
+      "motif": "root-bridge",
+      "palette": [
+        "#0b1f16",
+        "#00ff85",
+        "#52b788",
+        "#1b4332"
+      ],
+      "front": {
+        "scene": "Two tiers of braided aerial rubber-fig roots arching over emerald mountain water, framed by cloud forest ferns.",
+        "medium": "Botanical ink study",
+        "aspect": "3:2"
+      },
+      "back": {
+        "salutation": "Three thousand steps down,",
+        "inscription": "A bridge that grows stronger with every monsoon instead of rusting — infrastructure braided patiently across generations.",
+        "signoff": "— Postmarked Sohra",
+        "stampLabel": "MEGHALAYA • 15₹",
+        "postmarkDate": "AUG 2026"
+      },
+      "keywords": [
+        "meghalaya",
+        "craft",
+        "forest",
+        "nature"
+      ],
+      "genre": [
+        "Living Craft",
+        "Landscape"
+      ],
+      "inLanguage": "English"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VisualArtwork",
+      "additionalType": "Postcard",
+      "entityId": "postcard-old-delhi-dawn",
+      "name": "Old Delhi Dawn & Minarets",
+      "subtitle": "Sandstone arches and morning haze over Shahjahanabad",
+      "location": {
+        "name": "Chandni Chowk, Old Delhi",
+        "region": "Delhi",
+        "country": "India",
+        "coordinates": "28.6506° N, 77.2303° E",
+        "postmark": "DELHI GPO 110006"
+      },
+      "dateCreated": "2026-11",
+      "era": "Heritage",
+      "series": "City Postmarks",
+      "motif": "archway-dawn",
+      "palette": [
+        "#1b1212",
+        "#e05a2b",
+        "#f4a261",
+        "#3d2626"
+      ],
+      "front": {
+        "scene": "Red sandstone cusped arches framing the silhouette of Jama Masjid minarets as pigeons wheel through early winter mist.",
+        "medium": "Architectural silkscreen",
+        "aspect": "3:2"
+      },
+      "back": {
+        "salutation": "Early from Purani Dilli,",
+        "inscription": "Before the shutters roll up, the lanes belong to brass kettles, winter fog, and the sound of bicycle bells echoing off sandstone.",
+        "signoff": "— Postmarked Delhi 6",
+        "stampLabel": "DELHI • 15₹",
+        "postmarkDate": "NOV 2026"
+      },
+      "keywords": [
+        "delhi",
+        "architecture",
+        "heritage",
+        "dawn"
+      ],
+      "genre": [
+        "City Postmarks",
+        "Architecture"
+      ],
+      "inLanguage": "English"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VisualArtwork",
+      "additionalType": "Postcard",
+      "entityId": "postcard-varanasi-ghats",
+      "name": "Varanasi Ghats at Dusk",
+      "subtitle": "Stepped stone pavilions and lamp reflections on the Ganga",
+      "location": {
+        "name": "Dashashwamedh Ghat, Varanasi",
+        "region": "Uttar Pradesh",
+        "country": "India",
+        "coordinates": "25.3068° N, 83.0104° E",
+        "postmark": "VARANASI 221001"
+      },
+      "dateCreated": "2026-10",
+      "era": "Heritage",
+      "series": "River & Stone",
+      "motif": "river-ghats",
+      "palette": [
+        "#0d1321",
+        "#ff9f1c",
+        "#f9ca24",
+        "#1d3557"
+      ],
+      "front": {
+        "scene": "Layered stone steps descending into the river, wooden rowboats moored along the edge, and brass lamps shimmering across dark water.",
+        "medium": "Linocut study",
+        "aspect": "3:2"
+      },
+      "back": {
+        "salutation": "By the steps,",
+        "inscription": "Bronze bells, drifting incense, and a hundred small flames doubling themselves on the current as evening settles over the ghats.",
+        "signoff": "— Postmarked Kashi",
+        "stampLabel": "VARANASI • 15₹",
+        "postmarkDate": "OCT 2026"
+      },
+      "keywords": [
+        "varanasi",
+        "river",
+        "heritage",
+        "evening"
+      ],
+      "genre": [
+        "River & Stone",
+        "Heritage"
+      ],
+      "inLanguage": "English"
+    }
+  ]
+}

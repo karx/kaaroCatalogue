@@ -12,7 +12,7 @@
 export function generatePersonSchema(entity, catalogType) {
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Person",
+    "@type": entity["@type"] || "Thing",
     "@id": entity.entityId,
     "name": entity.name,
   };
@@ -151,4 +151,40 @@ export function updatePageMeta({ title, description }) {
   if (ogDesc && description) {
     ogDesc.setAttribute('content', description);
   }
+}
+
+/**
+ * Generate JSON-LD for a Shabdkosh DefinedTerm entity
+ */
+export function generateDefinedTermSchema(word) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "@id": word.entityId,
+    "name": word.name,
+    "alternateName": [word.transliteration, word.iast].filter(Boolean),
+    "inLanguage": word.inLanguage,
+    "description": word.description,
+    "inDefinedTermSet": word.inDefinedTermSet || "shabdkosh-index-001"
+  };
+}
+
+/**
+ * Generate JSON-LD for a Postcard VisualArtwork entity
+ */
+export function generatePostcardSchema(postcard) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VisualArtwork",
+    "additionalType": "Postcard",
+    "@id": postcard.entityId,
+    "name": postcard.name,
+    "description": postcard.front?.scene || postcard.subtitle || "",
+    "dateCreated": postcard.dateCreated,
+    "contentLocation": postcard.location ? {
+      "@type": "Place",
+      "name": `${postcard.location.name}, ${postcard.location.region}, ${postcard.location.country || 'India'}`
+    } : undefined,
+    "keywords": postcard.keywords || []
+  };
 }

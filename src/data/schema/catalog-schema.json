@@ -17,7 +17,9 @@
                     "enum": [
                         "comedy",
                         "poets",
-                        "custom"
+                        "custom",
+                        "shabdkosh",
+                        "postcards"
                     ]
                 },
                 "name": {
@@ -387,6 +389,241 @@
                     "const": "Person"
                 },
                 "@id": {
+                    "type": "string"
+                }
+            }
+        },
+        "DefinedTerm": {
+            "type": "object",
+            "required": [
+                "@type",
+                "entityId",
+                "name",
+                "transliteration",
+                "inLanguage",
+                "description"
+            ],
+            "properties": {
+                "@context": {
+                    "type": "string"
+                },
+                "@type": {
+                    "const": "DefinedTerm"
+                },
+                "entityId": {
+                    "type": "string"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "transliteration": {
+                    "type": "string"
+                },
+                "iast": {
+                    "type": "string"
+                },
+                "inLanguage": {
+                    "type": "string"
+                },
+                "origin": {
+                    "type": "string"
+                },
+                "partOfSpeech": {
+                    "type": "string"
+                },
+                "etymology": {
+                    "type": "object",
+                    "properties": {
+                        "roots": {
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "properties": {
+                                    "term": {
+                                        "type": "string"
+                                    },
+                                    "iast": {
+                                        "type": "string"
+                                    },
+                                    "meaning": {
+                                        "type": "string"
+                                    }
+                                }
+                            }
+                        },
+                        "literal": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "description": {
+                    "type": "string"
+                },
+                "nuance": {
+                    "type": "string"
+                },
+                "example": {
+                    "type": "object",
+                    "properties": {
+                        "devanagari": {
+                            "type": "string"
+                        },
+                        "transliteration": {
+                            "type": "string"
+                        },
+                        "translation": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "encounterNote": {
+                    "type": "string"
+                },
+                "keywords": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "genre": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "inDefinedTermSet": {
+                    "type": "string"
+                },
+                "dateAdded": {
+                    "type": "string"
+                }
+            }
+        },
+        "Postcard": {
+            "type": "object",
+            "required": [
+                "@type",
+                "entityId",
+                "name",
+                "location",
+                "front",
+                "back"
+            ],
+            "properties": {
+                "@context": {
+                    "type": "string"
+                },
+                "@type": {
+                    "const": "VisualArtwork"
+                },
+                "additionalType": {
+                    "const": "Postcard"
+                },
+                "entityId": {
+                    "type": "string"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "subtitle": {
+                    "type": "string"
+                },
+                "location": {
+                    "type": "object",
+                    "required": [
+                        "name",
+                        "region",
+                        "country"
+                    ],
+                    "properties": {
+                        "name": {
+                            "type": "string"
+                        },
+                        "region": {
+                            "type": "string"
+                        },
+                        "country": {
+                            "type": "string"
+                        },
+                        "coordinates": {
+                            "type": "string"
+                        },
+                        "postmark": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "dateCreated": {
+                    "type": "string"
+                },
+                "era": {
+                    "type": "string"
+                },
+                "series": {
+                    "type": "string"
+                },
+                "motif": {
+                    "type": "string"
+                },
+                "palette": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "front": {
+                    "type": "object",
+                    "required": [
+                        "scene"
+                    ],
+                    "properties": {
+                        "scene": {
+                            "type": "string"
+                        },
+                        "medium": {
+                            "type": "string"
+                        },
+                        "aspect": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "back": {
+                    "type": "object",
+                    "required": [
+                        "inscription"
+                    ],
+                    "properties": {
+                        "salutation": {
+                            "type": "string"
+                        },
+                        "inscription": {
+                            "type": "string"
+                        },
+                        "signoff": {
+                            "type": "string"
+                        },
+                        "stampLabel": {
+                            "type": "string"
+                        },
+                        "postmarkDate": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "keywords": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "genre": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "inLanguage": {
                     "type": "string"
                 }
             }

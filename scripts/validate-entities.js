@@ -14,6 +14,8 @@ import {
   validatePersonEntity,
   validateVideoEntity,
   validateWorkEntity,
+  validateShabdkoshEntity,
+  validatePostcardEntity,
   checkDuplicateSameAs,
   findFuzzyNameCollisions,
 } from './lib/validate.js';
@@ -45,6 +47,8 @@ async function main() {
   const comedyEntries = loadDir('comedy');
   const videoEntries = loadDir('videos');
   const workEntries = loadDir('works');
+  const shabdkoshEntries = loadDir('shabdkosh');
+  const postcardEntries = loadDir('postcards');
 
   const comedianIds = new Set(comedyEntries.map(e => e.data.entityId).filter(Boolean));
   const poetIds = new Set(poetEntries.map(e => e.data.entityId).filter(Boolean));
@@ -65,6 +69,16 @@ async function main() {
     errors.push(...validateWorkEntity(data, file, poetIds));
   }
 
+  // Validate shabdkosh entities
+  for (const { file, data } of shabdkoshEntries) {
+    errors.push(...validateShabdkoshEntity(data, file));
+  }
+
+  // Validate postcard entities
+  for (const { file, data } of postcardEntries) {
+    errors.push(...validatePostcardEntity(data, file));
+  }
+
   // Fuzzy name collision warnings (across all people)
   const allPeople = [...poetEntries, ...comedyEntries]
     .filter(e => e.data.name && e.data.entityId)
@@ -77,6 +91,8 @@ async function main() {
   console.log(`   Works:     ${workEntries.length}`);
   console.log(`   Comedians: ${comedyEntries.length}`);
   console.log(`   Videos:    ${videoEntries.length}`);
+  console.log(`   Shabdkosh: ${shabdkoshEntries.length}`);
+  console.log(`   Postcards: ${postcardEntries.length}`);
   console.log();
 
   if (warnings.length > 0) {

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "additionalType": "Postcard",
+  "entityId": "postcard-varanasi-ghats",
+  "name": "Varanasi Ghats at Dusk",
+  "subtitle": "Stepped stone pavilions and lamp reflections on the Ganga",
+  "location": {
+    "name": "Dashashwamedh Ghat, Varanasi",
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "coordinates": "25.3068° N, 83.0104° E",
+    "postmark": "VARANASI 221001"
+  },
+  "dateCreated": "2026-10",
+  "era": "Heritage",
+  "series": "River & Stone",
+  "motif": "river-ghats",
+  "palette": [
+    "#0d1321",
+    "#ff9f1c",
+    "#f9ca24",
+    "#1d3557"
+  ],
+  "front": {
+    "scene": "Layered stone steps descending into the river, wooden rowboats moored along the edge, and brass lamps shimmering across dark water.",
+    "medium": "Linocut study",
+    "aspect": "3:2"
+  },
+  "back": {
+    "salutation": "By the steps,",
+    "inscription": "Bronze bells, drifting incense, and a hundred small flames doubling themselves on the current as evening settles over the ghats.",
+    "signoff": "— Postmarked Kashi",
+    "stampLabel": "VARANASI • 15₹",
+    "postmarkDate": "OCT 2026"
+  },
+  "keywords": [
+    "varanasi",
+    "river",
+    "heritage",
+    "evening"
+  ],
+  "genre": [
+    "River & Stone",
+    "Heritage"
+  ],
+  "inLanguage": "English"
+}

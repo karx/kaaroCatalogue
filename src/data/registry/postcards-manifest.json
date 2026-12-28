@@ -1,0 +1,15 @@
+{
+  "catalogId": "postcards-index-001",
+  "catalogType": "postcards",
+  "name": "Postcards",
+  "description": "Curated visual and written postcards from places, travels, heritage architecture, and living craft — capturing both the front scene and the back postmark.",
+  "createdAt": "2026-12-28T14:00:00+05:30",
+  "updatedAt": "2026-12-28T14:00:00+05:30",
+  "metadata": {
+    "sources": [
+      "Curated Travel & Heritage Archive"
+    ],
+    "totalEntities": 7,
+    "lastSync": "2026-12-28T14:00:00+05:30"
+  }
+}

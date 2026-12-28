@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "additionalType": "Postcard",
+  "entityId": "postcard-bir-kangra-valley",
+  "name": "Bir & Kangra Valley Dusk",
+  "subtitle": "Paraglider silhouettes over cedar ridges in Himachal Pradesh",
+  "location": {
+    "name": "Bir, Kangra Valley",
+    "region": "Himachal Pradesh",
+    "country": "India",
+    "coordinates": "32.0419° N, 76.7235° E",
+    "postmark": "BIR-BILLING 176077"
+  },
+  "dateCreated": "2026-12",
+  "era": "Contemporary",
+  "series": "Himalayan Notes",
+  "motif": "mountain-dusk",
+  "palette": [
+    "#101828",
+    "#ff6b35",
+    "#f9ca24",
+    "#23395d"
+  ],
+  "front": {
+    "scene": "The Dhauladhar ridgeline catching amber last light while prayer flags flutter above the terraced Kangra valley floor.",
+    "medium": "Geometric relief print",
+    "aspect": "3:2"
+  },
+  "back": {
+    "salutation": "From the valley,",
+    "inscription": "Cold air off the Dhauladhars, warm chai near the landing site, and the sky still holding orange long after sunset.",
+    "signoff": "— Postmarked Bir",
+    "stampLabel": "HIMACHAL • 15₹",
+    "postmarkDate": "DEC 2026"
+  },
+  "keywords": [
+    "himachal",
+    "mountains",
+    "travel",
+    "dusk"
+  ],
+  "genre": [
+    "Himalayan Notes",
+    "Landscape"
+  ],
+  "inLanguage": "English"
+}

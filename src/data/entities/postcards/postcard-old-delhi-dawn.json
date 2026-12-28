@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "additionalType": "Postcard",
+  "entityId": "postcard-old-delhi-dawn",
+  "name": "Old Delhi Dawn & Minarets",
+  "subtitle": "Sandstone arches and morning haze over Shahjahanabad",
+  "location": {
+    "name": "Chandni Chowk, Old Delhi",
+    "region": "Delhi",
+    "country": "India",
+    "coordinates": "28.6506° N, 77.2303° E",
+    "postmark": "DELHI GPO 110006"
+  },
+  "dateCreated": "2026-11",
+  "era": "Heritage",
+  "series": "City Postmarks",
+  "motif": "archway-dawn",
+  "palette": [
+    "#1b1212",
+    "#e05a2b",
+    "#f4a261",
+    "#3d2626"
+  ],
+  "front": {
+    "scene": "Red sandstone cusped arches framing the silhouette of Jama Masjid minarets as pigeons wheel through early winter mist.",
+    "medium": "Architectural silkscreen",
+    "aspect": "3:2"
+  },
+  "back": {
+    "salutation": "Early from Purani Dilli,",
+    "inscription": "Before the shutters roll up, the lanes belong to brass kettles, winter fog, and the sound of bicycle bells echoing off sandstone.",
+    "signoff": "— Postmarked Delhi 6",
+    "stampLabel": "DELHI • 15₹",
+    "postmarkDate": "NOV 2026"
+  },
+  "keywords": [
+    "delhi",
+    "architecture",
+    "heritage",
+    "dawn"
+  ],
+  "genre": [
+    "City Postmarks",
+    "Architecture"
+  ],
+  "inLanguage": "English"
+}

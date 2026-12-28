@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-rubaru",
+  "name": "रूबरू",
+  "transliteration": "Rubaru",
+  "iast": "rū-ba-rū",
+  "inLanguage": "Urdu / Hindi",
+  "origin": "Persian → Urdu / Hindi",
+  "partOfSpeech": "Adverb / Adjective",
+  "etymology": {
+    "roots": [
+      {
+        "term": "रू",
+        "iast": "rū",
+        "meaning": "face"
+      },
+      {
+        "term": "ब",
+        "iast": "ba",
+        "meaning": "to, with"
+      },
+      {
+        "term": "रू",
+        "iast": "rū",
+        "meaning": "face"
+      }
+    ],
+    "literal": "face to face"
+  },
+  "description": "Face to face; in direct, unmediated presence of another person, a place, or an undeniable truth.",
+  "nuance": "Brings immediacy and honesty — standing रूबरू means no screens, no distance, and no excuses between you and what's in front of you.",
+  "example": {
+    "devanagari": "बरसों बाद पुराने दोस्त से रूबरू मिलकर वक्त थम सा गया।",
+    "transliteration": "Barson baad purane dost se rubaru milkar waqt tham sa gaya.",
+    "translation": "Meeting an old friend face to face after years made time seem to stand still."
+  },
+  "encounterNote": "Favored in Hindi/Urdu cinema and conversation for moments of real presence.",
+  "keywords": [
+    "presence",
+    "encounter",
+    "conversation",
+    "honesty"
+  ],
+  "genre": [
+    "Persian → Urdu / Hindi",
+    "Presence"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}

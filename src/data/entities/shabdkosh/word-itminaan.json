@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "entityId": "word-itminaan",
+  "name": "इत्मीनान",
+  "transliteration": "Itminaan",
+  "iast": "itmīnān",
+  "inLanguage": "Urdu / Hindi",
+  "origin": "Arabic → Urdu / Hindi",
+  "partOfSpeech": "Noun (masculine)",
+  "etymology": {
+    "roots": [
+      {
+        "term": "طمأن",
+        "iast": "ṭ-m-ʾ-n",
+        "meaning": "to be calm, tranquil, reassured"
+      }
+    ],
+    "literal": "tranquility, quiet assurance"
+  },
+  "description": "Unhurried calm and quiet assurance; the luxury of taking your time with complete ease and peace of mind.",
+  "nuance": "Used lovingly in everyday Hindustani — 'इत्मीनान से बैठो' means not just 'sit down', but 'settle in without rushing, there is no hurry here.'",
+  "example": {
+    "devanagari": "चाय बनाओ, आज इत्मीनान से बात करेंगे।",
+    "transliteration": "Chai banao, aaj itminaan se baat karenge.",
+    "translation": "Make some chai — today we'll talk unhurriedly, at complete ease."
+  },
+  "encounterNote": "One of the warmest words in conversational Hindustani for slowing a room down.",
+  "keywords": [
+    "calm",
+    "stillness",
+    "conversation",
+    "presence"
+  ],
+  "genre": [
+    "Arabic → Urdu / Hindi",
+    "Stillness"
+  ],
+  "inDefinedTermSet": "shabdkosh-index-001",
+  "dateAdded": "2026-12-28"
+}
