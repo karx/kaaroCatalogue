@@ -32,6 +32,8 @@
       "dateCreated": "2026-12",
       "era": "Contemporary",
       "series": "Himalayan Notes",
+      "edition": "bespoke-kaaro",
+      "bespokeBy": "kaaro",
       "motif": "mountain-dusk",
       "palette": [
         "#101828",
@@ -80,6 +82,8 @@
       "dateCreated": "2026-06",
       "era": "Coastal Heritage",
       "series": "Coastal Postmarks",
+      "edition": "bespoke-kaaro",
+      "bespokeBy": "kaaro",
       "motif": "coastal-nets",
       "palette": [
         "#091a24",
@@ -128,6 +132,8 @@
       "dateCreated": "2026-07",
       "era": "Heritage",
       "series": "River & Stone",
+      "edition": "bespoke-kaaro",
+      "bespokeBy": "kaaro",
       "motif": "granite-boulders",
       "palette": [
         "#1c1917",
@@ -176,6 +182,8 @@
       "dateCreated": "2026-09",
       "era": "Heritage",
       "series": "Heritage Geometry",
+      "edition": "bespoke-kaaro",
+      "bespokeBy": "kaaro",
       "motif": "jharokha-grid",
       "palette": [
         "#2b161b",
@@ -224,6 +232,8 @@
       "dateCreated": "2026-08",
       "era": "Living Heritage",
       "series": "Living Craft",
+      "edition": "bespoke-kaaro",
+      "bespokeBy": "kaaro",
       "motif": "root-bridge",
       "palette": [
         "#0b1f16",
@@ -272,6 +282,8 @@
       "dateCreated": "2026-11",
       "era": "Heritage",
       "series": "City Postmarks",
+      "edition": "bespoke-kaaro",
+      "bespokeBy": "kaaro",
       "motif": "archway-dawn",
       "palette": [
         "#1b1212",
@@ -320,6 +332,8 @@
       "dateCreated": "2026-10",
       "era": "Heritage",
       "series": "River & Stone",
+      "edition": "bespoke-kaaro",
+      "bespokeBy": "kaaro",
       "motif": "river-ghats",
       "palette": [
         "#0d1321",

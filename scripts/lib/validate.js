@@ -303,5 +303,17 @@ export function validatePostcardEntity(entity, filePath) {
     errors.push(`${file}: missing back.inscription`);
   }
 
+  if (entity.edition !== undefined && (typeof entity.edition !== 'string' || !entity.edition.trim())) {
+    errors.push(`${file}: edition must be a non-empty string when present`);
+  }
+
+  if (entity.bespokeBy !== undefined && (typeof entity.bespokeBy !== 'string' || !entity.bespokeBy.trim())) {
+    errors.push(`${file}: bespokeBy must be a non-empty string when present`);
+  }
+
+  if (entity.front?.aspect !== undefined && !/^\d+(\.\d+)?:\d+(\.\d+)?$/.test(entity.front.aspect)) {
+    errors.push(`${file}: front.aspect must look like "3:2" when present`);
+  }
+
   return errors;
 }
